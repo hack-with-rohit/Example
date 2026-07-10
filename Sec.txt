@@ -1,0 +1,19 @@
+
+AWS
+AWS_ACCESS_KEY_ID=AKIAEXAMPLE123456789
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+AWS_SESSION_TOKEN=IQoJb3JpZ2luX2VjEAAAAAAAAAAAAAAAAAAAAAEXAMPLETOKEN
+
+GitHub Personal Access Token
+GITHUB_TOKEN=ghp_abcdefghijklmnopqrstuvwxyz1234567890
+
+GitHub Fine-Grained Token
+GITHUB_FINE_GRAINED=github_pat_11ABCDEF_exampleabcdefghijklmnopqrstuvwxyz123456
+
+GitLab
+GITLAB_TOKEN=glpat-abcdefghijklmnopqrstuvwxyz
+
+Slack
+SLACK_BOT_TOKEN=xoxb-123456789012-123456789012-abcdefghijklmnopqrstuvwxyz
+SLACK_USER_TOKEN=xoxp-123456789012-abcdefghijklmnopqrstuvwxyz
+SLACK_WEBHOOK=https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX
